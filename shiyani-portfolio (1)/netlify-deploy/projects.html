@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Shiyani Mbanjwa</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<script>(function(){var t=localStorage.getItem("theme")||"dark";document.documentElement.setAttribute("data-theme",t);})();</script>
+</head>
+<body>
+
+  <nav id="navbar">
+    <div class="nav-logo">SM<span class="dot">.</span></div>
+    <div class="nav-right">
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme"><span class="theme-icon sun">&#9728;</span><span class="theme-icon moon">&#9790;</span></button>
+      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="page-hero">
+    <div class="page-hero-bg">
+      <div class="orb orb2"></div>
+      <div class="orb orb3"></div>
+    </div>
+    <div class="page-hero-content">
+      <span class="page-tag">My Work</span>
+      <h1>Projects <em>I've</em> Built</h1>
+      <p>Real-world systems designed, developed, and deployed — from facial recognition to clinic platforms.</p>
+    </div>
+  </section>
+
+  <section class="section projects-section">
+    <div class="container">
+
+      <!-- Filter -->
+      <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="flask">Flask</button>
+        <button class="filter-btn" data-filter="ai">AI / Vision</button>
+        <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+      </div>
+
+      <div class="projects-grid" id="projects-grid">
+
+        <div class="proj-card" data-tags="flask ai fullstack">
+          <div class="proj-header ph1">
+            <div class="proj-icon">👤</div>
+            <div class="proj-date">Apr 2025 – Oct 2025</div>
+          </div>
+          <div class="proj-body">
+            <h3>Face Recognition Website</h3>
+            <p class="proj-sub">Face recognition for student attendance</p>
+            <p class="proj-desc">Students register with face capture stored in a database. On login, they see available classes, modules, and time slots. When a class starts, students verify their face to mark attendance — fully automated and secure.</p>
+            <div class="proj-tech">
+              <span>Python Flask</span><span>SQLite</span><span>OpenCV</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </div>
+          <div class="proj-footer">
+            <a href="https://github.com/Bebaby24" target="_blank" class="proj-link">View on GitHub →</a>
+          </div>
+        </div>
+
+        <div class="proj-card" data-tags="flask fullstack">
+          <div class="proj-header ph2">
+            <div class="proj-icon">🏥</div>
+            <div class="proj-date">Aug 2024</div>
+          </div>
+          <div class="proj-body">
+            <h3>Clinic Management System</h3>
+            <p class="proj-sub">Clinic system to book appointments</p>
+            <p class="proj-desc">A clinic system that allows patients to book appointments without being on clinic premises. Users can see available doctors and nurses and choose according to their preferred time slot.</p>
+            <div class="proj-tech">
+              <span>Python Flask</span><span>SQLite</span><span>HTML</span><span>CSS</span>
+            </div>
+          </div>
+          <div class="proj-footer">
+            <a href="https://github.com/Bebaby24" target="_blank" class="proj-link">View on GitHub →</a>
+          </div>
+        </div>
+
+        <div class="proj-card" data-tags="flask fullstack">
+          <div class="proj-header ph3">
+            <div class="proj-icon">🗳️</div>
+            <div class="proj-date">Aug 2024</div>
+          </div>
+          <div class="proj-body">
+            <h3>Voting System</h3>
+            <p class="proj-sub">Student voting system</p>
+            <p class="proj-desc">A website built to help students elect their SRC or housecom in their residences. Features a full-stack architecture with Python Flask backend, SQLite database, CSS/HTML/JavaScript frontend, deployed on Vercel.</p>
+            <div class="proj-tech">
+              <span>Python Flask</span><span>SQLite</span><span>CSS</span><span>HTML</span><span>JavaScript</span><span>Vercel</span>
+            </div>
+          </div>
+          <div class="proj-footer">
+            <a href="https://github.com/Bebaby24" target="_blank" class="proj-link">View on GitHub →</a>
+          </div>
+        </div>
+
+        <div class="proj-card" data-tags="flask ai fullstack">
+          <div class="proj-header ph4">
+            <div class="proj-icon">🎓</div>
+            <div class="proj-date">May 2023</div>
+          </div>
+          <div class="proj-body">
+            <h3>Student Management System</h3>
+            <p class="proj-sub">Student attendance using face recognition</p>
+            <p class="proj-desc">A system for student attendance using face recognition. Students are marked present using face recognition when they attend a session. Built with Python Flask, CSS, JS, HTML and SQLite as the database.</p>
+            <div class="proj-tech">
+              <span>Python Flask</span><span>CSS</span><span>JS</span><span>HTML</span><span>SQLite</span>
+            </div>
+          </div>
+          <div class="proj-footer">
+            <a href="https://github.com/Bebaby24" target="_blank" class="proj-link">View on GitHub →</a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Add Project CTA -->
+      <div class="add-project-section">
+        <div class="add-project-card">
+          <div class="add-icon">+</div>
+          <h3>More Projects Coming</h3>
+          <p>Currently working on new projects in data analytics and machine learning. Follow my GitHub for updates.</p>
+          <a href="https://github.com/Bebaby24" target="_blank" class="btn-outline">Follow on GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="cta-inner">
+      <div class="cta-text">
+        <h2>Interested in collaborating?</h2>
+        <p>I'm always open to exciting projects and learning opportunities. Let's connect!</p>
+      </div>
+      <a href="contact.html" class="btn-primary large">Get In Touch →</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="footer-logo">SM<span class="dot">.</span></span>
+      <p>© 2026 Shiyani Mbanjwa. Built with love in Durban.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
